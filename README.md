@@ -9,7 +9,7 @@
    ```
 3. Запустить контейнеры:
    ```bash
-   docker-compose up -d --build
+   docker compose up
    ```
 
 ## Основные таблицы базы данных
