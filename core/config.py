@@ -1,0 +1,9 @@
+from pydantic_settings import BaseSettings, SettingsConfigDict
+
+class Settings(BaseSettings):
+    BOT_TOKEN: str = "DEFAULT_TOKEN"
+    DATABASE_URL: str = "postgresql+asyncpg://postgres:postgres@localhost:5432/news_bot"
+    
+    model_config = SettingsConfigDict(env_file=".env", env_file_encoding="utf-8", extra="ignore")
+
+settings = Settings()
